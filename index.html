@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>About Me</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #1c53d3;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 60px auto;
+      background: #5a74ad;
+      padding: 40px;
+      border-radius: 18px;
+      box-shadow: 0 25px 60px rgba(0,0,0,.5);
+      border: 1px solid #1f2937;
+      position: relative;
+    }
+      .download-btn {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: #4f46e5;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+      z-index: 10;
+      }
+
+  .download-btn:hover {
+  background: #4338ca;
+  }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      margin-bottom: 30px;
+    }
+
+    .header img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #2563eb;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      color: #fff;
+    }
+
+    .tag {
+      color: #9ca3af;
+      font-size: .95rem;
+    }
+
+    .section {
+      margin-top: 25px;
+    }
+
+    .section h2 {
+      margin-bottom: 10px;
+      color: #93c5fd;
+      letter-spacing: .5px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .skill {
+      padding: 8px 14px;
+      background: #19273a;
+      border-radius: 10px;
+      border: 1px solid #374151;
+      color: #cbd5f5;
+    }
+
+    .links a {
+      display: inline-block;
+      margin-right: 15px;
+      margin-top: 10px;
+      text-decoration: none;
+      color: #1b2a3b;
+      border-bottom: 1px dotted transparent;
+      transition: .2s;
+    }
+
+    .links a:hover {
+      border-bottom: 1px dotted #222b36;
+    }
+
+    .music-player {
+      margin-top: 20px;
+      padding: 15px 0;
+      text-align: center;
+    }
+
+    .music-player audio {
+      width: 100%;
+      max-width: 350px;
+      outline: none;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 25px;
+      color: #6b7280;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        max-width: 95%;
+        padding: 20px;
+        margin: 30px auto;
+      }
+
+      .header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .header img {
+        width: 100px;
+        height: 100px;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+      }
+
+      .skills {
+        justify-content: center;
+      }
+
+      .links a {
+        margin-right: 10px;
+      }
+
+      .music-player audio {
+        max-width: 100%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        max-width: 100%;
+        padding: 15px;
+        margin: 10px auto;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+
+      .section h2 {
+        font-size: 1.2rem;
+      }
+
+      .links a {
+        display: block;
+        margin-bottom: 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <a href="tetopear.apk" download class="download-btn">Teto Pear App</a>
+
+    <div class="header">
+      <img src="pfp.png" alt="Profile Picture">
+      <div>
+        <h1>Radoslav Djolev</h1>
+        <p class="tag">Developer • Designer • Human • Listener • Emotional Supporter </p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>👋 About Me</h2>
+      <p>
+        Hi! I'm <strong>Radoslav Djolev</strong>, 16 years old from Burgas, studies at Pgee. Fav animals: Cats and CHICKENS 🐔🌳, technology and music. Fav artists: The Weeknd, Billie Eilish, Kanye West, Nessa Barrett, The NBHD and more.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>🔥 Skills</h2>
+      <div class="skills">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">A bit of C#</span>
+        <span class="skill">Android MIT Inventor</span>
+        <span class="skill">Windows Development</span>
+        <span class="skill">Video Editing</span>
+        <span class="skill">iOS Customization</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>🌐 Find Me</h2>
+      <div class="links">
+        <a href="https://github.com/radodjolev92-maker">GitHub</a>
+        <a href="https://www.instagram.com/sakatiq09/">Instagram</a>
+        <a href="https://www.tiktok.com/@sakatiq">TikTok</a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Some of my fav songs</h2>
+    </div>
+
+    <div class="music-player">
+      <h3>🎵 Lights Down Low</h3>
+      <audio controls><source src="song1.mp3" type="audio/mpeg"></audio>
+    </div>
+
+    <div class="music-player">
+      <h3>🎵 Nda</h3>
+      <audio controls><source src="song2.mp3" type="audio/mpeg"></audio>
+    </div>
+
+    <div class="music-player">
+      <h3>🎵 Lost</h3>
+      <audio controls><source src="song3.mp3" type="audio/mpeg"></audio>
+    </div>
+
+    <div class="music-player">
+      <h3>🎵 P*rn⭐</h3>
+      <audio controls><source src="song4.mp3" type="audio/mpeg"></audio>
+    </div>
+
+    <div class="music-player">
+      <h3>🎵 Chihiro</h3>
+      <audio controls><source src="song5.mp3" type="audio/mpeg"></audio>
+    </div>
+
+    <div class="music-player">
+      <h3>🎵 Runaway</h3>
+      <audio controls><source src="song6.mp3" type="audio/mpeg"></audio>
+    </div>
+
+    <div class="music-player">
+      <h3>🎵 Surreal</h3>
+      <audio controls><source src="song7.mp3" type="audio/mpeg"></audio>
+    </div>
+
+    <div class="music-player">
+      <h3>🎵 Formula</h3>
+      <audio controls><source src="song8.mp3" type="audio/mpeg"></audio>
+    </div>
+
+    <div class="music-player">
+      <h3>🎵 Opr</h3>
+      <audio controls><source src="song9.mp3" type="audio/mpeg"></audio>
+    </div>
+
+    <div class="music-player">
+      <h3>🎵 If u think im pretty</h3>
+      <audio controls><source src="song10.mp3" type="audio/mpeg"></audio>
+    </div>
+
+    <div class="music-player">
+      <h3>🎵 Pitbull Terrier</h3>
+      <audio controls><source src="song11.mp3" type="audio/mpeg"></audio>
+    </div>
+
+    <div class="music-player">
+      <h3>🎵 I like the way u kiss me</h3>
+      <audio controls><source src="song12.mp3" type="audio/mpeg"></audio>
+    </div>
+
+    <div class="music-player">
+      <h3>🎵 Kerosene</h3>
+      <audio controls><source src="song13.mp3" type="audio/mpeg"></audio>
+    </div>
+
+    <div class="music-player">
+      <h3>🎵 Sonne</h3>
+      <audio controls><source src="song14.mp3" type="audio/mpeg"></audio>
+    </div>
+
+    <div class="music-player">
+      <h3>🎵 Les-instrumental</h3>
+      <audio controls><source src="song15.mp3" type="audio/mpeg"></audio>
+    </div>
+
+    <div class="section" style="text-align: center; margin: 20px;">
+      <h2>Surpise</h2>
+      
+      <img 
+        src="clickme.png" 
+        alt="Picture" 
+        style="width: 300px; height: auto; cursor: pointer;" 
+        id="clickableImage"
+      >
+      
+      <audio id="audioPlayer" src="chicken on tree.mp3"></audio>
+    </div>
+    
+    <footer style="text-align: center; margin-top: 20px;">
+      © 2025 Rado Djolev
+    </footer>
+    
+    <script>
+      const audio = document.getElementById('audioPlayer');
+      const image = document.getElementById('clickableImage');
+    
+      const staticImage = "clickme.png";
+      const gifImage = "chicken.gif";
+    
+      image.addEventListener('click', () => {
+        audio.currentTime = 0;
+        audio.play();
+    
+        if (image.src.includes(staticImage)) {
+          image.src = gifImage;
+        } else {
+          image.src = "";
+          setTimeout(() => {
+            image.src = gifImage;
+          }, 10);
+        }
+      });
+    </script>
+    
+
+  </div>
+</body>
+
+
+  </div>
+</body>
+</html>
